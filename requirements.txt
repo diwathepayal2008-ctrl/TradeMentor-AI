@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+yfinance>=0.2.50
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+scikit-learn>=1.4
+textblob>=0.18
+google-genai>=1.0
